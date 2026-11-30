@@ -38,12 +38,13 @@ This isn't AI applied to chemistry as a feature. It's chemistry reimagined as so
 
 | Project | Role | Status |
 |---|---|---|
-| **IntelliForm™** | Agentic formulation intelligence platform | Active · [ChemeNova](https://github.com/Cheme-Nova) |
+| **IntelliForm™** | Agentic formulation intelligence platform · [peer-reviewed](https://doi.org/10.1039/D6DD00112B) | Active · [Cheme-Nova/IntelliForm](https://github.com/Cheme-Nova/IntelliForm) |
+| **ThermalForm + OrbitChem E595** | PFAS-free immersion cooling fluids · space outgassing model | [Live](https://shehanmakani.github.io/fluids-heat-vacuum/) |
 | **FormulAI** | Natural language → formulation engine | [Live v1.0](https://github.com/shehanmakani/FormulAI) |
 | **MaximusX** | Private GPU-accelerated AI edge node | Pilot · Jetson Orin Nano |
 | **Formulation Time Machine** | Arrhenius kinetic lifecycle prediction | [Optimizing](https://github.com/shehanmakani/Formulation-Time-Machine) |
 | **Cheminformatics ML** | Kaggle portfolio · 6 notebooks | [Active](https://github.com/shehanmakani/cheminformatics-ml) |
-| **TradeBot** | Algorithmic trading system · Alpaca + Telegram | Private |
+| **TradeBot** | Algorithmic trading system · Alpaca + Telegram approval gate | [Paper trading](https://github.com/shehanmakani/tradebot) |
 
 ---
 
@@ -75,7 +76,12 @@ PLATFORMS        = ["Vercel", "Docker", "PM2", "Cloudflare Tunnel", "Alpaca Mark
 
 Products shipped: Calcium Chloride FCC · D-Limonene · Sodium Benzoate · Propylene Glycol · IPA 99% · Citric Acid across India, the Middle East, and North America.
 
-Research: Surrogate-assisted multi-objective optimization for chemical formulation · published RSC Digital Discovery · ORCID [0009-0005-6746-308X](https://orcid.org/0009-0005-6746-308X)
+## Publications
+
+- **From Benchmark to Production: A Surrogate-Assisted Multi-Objective Optimization Framework for Industrial Chemical Formulation at Scale** · *Digital Discovery* (RSC), 2026 · [doi:10.1039/D6DD00112B](https://doi.org/10.1039/D6DD00112B) · code archive [doi:10.5281/zenodo.20724435](https://doi.org/10.5281/zenodo.20724435)
+- AI in chemical manufacturing · *Chemical Engineering Progress* (AIChE)
+
+ORCID [0009-0005-6746-308X](https://orcid.org/0009-0005-6746-308X)
 
 ---
 
@@ -143,6 +149,8 @@ Recursive agentic life-path simulation via decision intelligence
 ## Connect
 
 [LinkedIn](https://linkedin.com/in/shehanmakani) &nbsp;·&nbsp;
+[ChemeNova](https://chemenova.com) &nbsp;·&nbsp;
+[Kaggle](https://www.kaggle.com/shehanmakani) &nbsp;·&nbsp;
 [Medium](https://medium.com/@shehanmakani) &nbsp;·&nbsp;
 [Portfolio](https://sites.google.com/view/shehanmakani/home) &nbsp;·&nbsp;
 [ORCID](https://orcid.org/0009-0005-6746-308X) &nbsp;·&nbsp;
